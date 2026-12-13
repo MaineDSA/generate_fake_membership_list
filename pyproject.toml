@@ -30,8 +30,8 @@ dev = [
     {include-group = "types"},
 ]
 lint = [
-    "ruff~=0.17",
-    "ssort~=0.17",
+    "ruff~=0.17.7",
+    "ssort~=0.19",
 ]
 pre-commit = [
     "pre-commit>=4.7",
@@ -40,7 +40,7 @@ security = [
     "bandit[sarif]~=1.9.4",
 ]
 types = [
-    "ty>=0.0.90",
+    "ty>=1.4.0",
     "pandas-stubs>=3.0",
     "types-python-dateutil>=2.9",
     "types-tqdm>=4.70",
