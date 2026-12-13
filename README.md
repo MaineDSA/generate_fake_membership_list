@@ -5,7 +5,7 @@
 A python module to randomly generate a membership list in the style of DSA National for use in testing DSA tech tools.
 
 ## Getting Started
-To run this code, you'll need to have Python 3.9, 3.10, 3.11, or 3.12 installed on your machine. [Windows installation instructions](https://learn.microsoft.com/en-us/windows/python/beginners).
+To run this code, you'll need to have Python 3.12+ installed on your machine.
 You'll also need to clone this repository into a folder on your computer.
 Once you have done this, you need to install the required packages by running the following commands from inside the project folder:
 
